@@ -45,4 +45,4 @@ Copy `skills/ai-flowchart-builder/` into `~/.gemini/config/skills/`, `~/.claude/
 ## License / Giấy phép
 
 Released under the **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (VBC).
-Part of [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).
+Published by [Vietnam Enterprise Community Development Co., Ltd. (VBC)](https://github.com/vbc-official).
