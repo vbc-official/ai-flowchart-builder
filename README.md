@@ -46,22 +46,11 @@ Copy `skills/ai-flowchart-builder/` into `~/.gemini/config/skills/`, `~/.claude/
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-flowchart-builder/SKILL.md` and bilingual templates in `skills/ai-flowchart-builder/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"Chuẩn hóa quy trình / SOP & business workflow: Documenting approvals, onboarding, refund handling, or operational pipelines"*
 - *"Luồng kỹ thuật / System & API logic: Visualizing authentication flows, retry/fallback logic, webhook pipelines, or state transitions"*
 - *"Sơ đồ phân luồng / Swimlane diagrams: Clarifying handoffs across departments (e.g., Sales -> Finance -> Ops) using Mermaid subgraph"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
