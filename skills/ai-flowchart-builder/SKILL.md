@@ -1,17 +1,7 @@
 ---
 name: ai-flowchart-builder
-description: >
-  Design process flowcharts, swimlane diagrams, and decision trees in Mermaid or ASCII.
-  Thiết kế lưu đồ quy trình, sơ đồ phân luồng (swimlane) và cây quyết định chuẩn xác.
-metadata:
-  title: "AI Flowchart Builder"
-  group: "Global Bilingual"
-  target_users: "Analysts, Developers, Ops / Chuyên viên quy trình, Lập trình viên"
-  menu_categories:
-    - "Design"
-    - "Development"
-    - "Automation"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Flowchart Builder: >
 ---
 
 # AI Flowchart Builder
