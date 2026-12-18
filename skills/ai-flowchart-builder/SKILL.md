@@ -1,7 +1,7 @@
 ---
 name: ai-flowchart-builder
 description: >-
-  Use when applying AI Flowchart Builder: >
+  Use when you need to design process flowcharts, swimlane diagrams, and decision trees in Mermaid or ASCII | Kích hoạt khi cần thiết kế lưu đồ quy trình, sơ đồ phân luồng và cây quyết định.
 ---
 
 # AI Flowchart Builder

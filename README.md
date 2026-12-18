@@ -52,6 +52,14 @@ Copy `skills/ai-flowchart-builder/` into `~/.gemini/config/skills/`, `~/.claude/
 - *"Luồng kỹ thuật / System & API logic: Visualizing authentication flows, retry/fallback logic, webhook pipelines, or state transitions"*
 - *"Sơ đồ phân luồng / Swimlane diagrams: Clarifying handoffs across departments (e.g., Sales -> Finance -> Ops) using Mermaid subgraph"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Design process flowcharts, swimlane diagrams, and decision trees in Mermaid or ASCII
+- **Target Audience:** Analysts, Developers, Ops
+- **Operating Manual:** See [skills/ai-flowchart-builder/SKILL.md](./skills/ai-flowchart-builder/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-flowchart-builder to design process flowcharts, swimlane diagrams, and decision trees in Mermaid or ASCII."*
+
 ---
 
 ## License / Giấy phép

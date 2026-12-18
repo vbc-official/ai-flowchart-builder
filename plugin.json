@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-flowchart-builder",
   "homepage": "https://github.com/vbc-official",
-  "description": "Design process flowcharts, swimlane diagrams, and decision trees in Mermaid or ASCII. Thiết kế lưu đồ quy trình, sơ đồ phân luồng và cây quyết định. Target: Analysts, Developers, Ops / Chuyên viên quy trình, Lập trình viên.",
+  "description": "Design process flowcharts, swimlane diagrams, and decision trees in Mermaid or ASCII | Thiết kế lưu đồ quy trình, sơ đồ phân luồng và cây quyết định",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Chuẩn hóa quy trình / SOP & business workflow: Documenting approvals, onboarding, refund handling, or operational pipelines",
